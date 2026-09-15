@@ -8,12 +8,14 @@
 <b>Languages:</b><br>
 <img alt="Python" src="https://img.shields.io/badge/Python%20IDLE-3776AB?logo=python&logoColor=fff">
 <img alt="javascript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000">
+<img alt="C" src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" />
 <img alt="html5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img alt="css" src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff">
 <br>
 <br>
 <b>Frontend:</b><br>
 <img alt="React" src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black">
+<img alt="tailwind" src="https://img.shields.io/badge/Tailwind%20CSS-%2338B2AC.svg?logo=tailwind-css&logoColor=white" />
 <img alt="bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=fff">
 <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
 <br>
@@ -30,13 +32,16 @@
 <img alt="VSCode" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white">
 <img alt="figma" src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white">
 <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img alt="github" src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white">
+<img alt="github" src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white"/>
+<img alt="render" src="https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=000"/>
+<img alt="vercel" src="https://img.shields.io/badge/Vercel-%23000000.svg?logo=vercel&logoColor=white" />
+<img alt="jupyter" src="https://img.shields.io/badge/Jupyter-ffffff?logo=Jupyter"/>
+<img alt="numpy" src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff" />
 <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
 <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
 <img alt="leetcode" src="https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06">
 <br>
 
-<b>Other:</b><br>
 
 <b>Other:</b><br>
 <img alt="blender" src="https://img.shields.io/badge/Blender-%23F5792A.svg?logo=blender&logoColor=white">
