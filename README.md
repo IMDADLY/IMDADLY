@@ -1,13 +1,12 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! Nice to see you.</h1>
 
 <p>Welcome to my page! </br> I'm Imdadurahman, a passionate self-learned full-stack developer from <img src="https://cdn-icons-png.flaticon.com/512/9906/9906480.png" width="13"/> <b>Kerala, India.</b> My personal interests are mathematics, problem-solving, and coding.</p>
-<h3><img src="assets/toolbox.gif">My Working Stack — So Far!</h3>
+<h3><img src="assets/toolbox.gif">Tools I have familiar with : </h3>
 <p>
 <br>
 <b>Coding:</b><br>
 <img alt="VSCode" src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white">
 <img alt="figma" src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white">
-<img alt="GPT" src="https://img.shields.io/badge/ChatGPT-74aa9c?logo=openai&logoColor=white">
 <img alt="Python" src="https://img.shields.io/badge/Python%20IDLE-3776AB?logo=python&logoColor=fff">
 <img alt="Flask" src="https://img.shields.io/badge/Flask-000?logo=flask&logoColor=fff">
 <img alt="mySQL" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff">
@@ -16,6 +15,9 @@
 <img alt="stack" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white">
 <img alt="css" src="https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff">
 <img alt="Styled Components" src="https://img.shields.io/badge/-Styled_Components-db7092?style=flat-square&logo=styled-components&logoColor=white" />
+<img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white">
+<img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black">
 <img alt="git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img alt="github" src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white">
 <img alt="npm" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
